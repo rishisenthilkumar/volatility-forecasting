@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.parquet
+reports/*.parquet
+.ipynb_checkpoints/
